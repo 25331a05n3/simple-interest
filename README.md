@@ -1,5 +1,7 @@
 # simple-interest
 print("25331A05N3")
-r=float(input("enter radius="))
-area=3.14*r*r
-print("area of circle=",area)
+p=float(input("enter principal amount="))
+r=int(input("enter rate of interest="))
+t=float(input("enter time="))
+si=p*t*r/100
+print("simple interest=",si)
